@@ -1,0 +1,23 @@
+[
+  {
+    "artista": "Juanes",
+    "fecha": "2026-04-10",
+    "lugar": "Auditorio Nacional",
+    "url": "https://www.ticketmaster.com/juanes",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/4/42/Juanes_2020.jpg"
+  },
+  {
+    "artista": "Shakira",
+    "fecha": "2026-05-02",
+    "lugar": "Estadio Azteca",
+    "url": "https://www.ticketmaster.com/shakira",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Shakira_2018.jpg"
+  },
+  {
+    "artista": "Coldplay",
+    "fecha": "2026-06-15",
+    "lugar": "Foro Sol",
+    "url": "https://www.ticketmaster.com/coldplay",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Coldplay_2017.jpg"
+  }
+]
